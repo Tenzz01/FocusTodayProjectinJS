@@ -1,2 +1,3 @@
 # FocusTodayProjectinJS
-A simple focus to do list
+<b>A simple focus to do list.</b>
+
